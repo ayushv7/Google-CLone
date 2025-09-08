@@ -1,0 +1,317 @@
+:root{
+    --main:#202124;
+}
+* {
+   margin:0; 
+   padding:0;
+   box-sizing:border-box ;
+}
+
+body{
+    background-color: var(--main);
+}
+
+#logo{
+    letter-spacing:-13px;
+    margin-top:10vh;
+    text-align:center ;
+    font-size:90px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+#logo .rot{
+    display:inline-block;
+    transform:rotate(-20deg);
+}
+
+#top{
+    height:40px;
+    width:100vw;
+    background: var(--main);
+    color: white;
+    display: flex;
+    justify-content:space-between;
+}
+
+#left {
+    display: flex;
+    align-items: center;
+    
+}
+
+#left > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#left h4 {
+    margin: 0;  
+    font-size: 10px;
+}
+
+
+#one{
+    height:40px;
+    width:35px;
+    align-items:center;
+    border-bottom:3px solid #A8C8FB;
+    text-align: center;
+    color:#A8C8FB;
+}
+
+#one h4{
+    font-family: 'Poppins', sans-serif;
+}
+#two{
+    height:40px;
+    width:50px;
+    font-size:15px;
+    align-items:center;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+#two a{
+    text-decoration: none; 
+    color: white;
+}
+#right{
+    display:flex;
+    align-items: center;
+    justify-content:right;
+}
+.langgg{
+    color:lightblue;
+}
+#right > #proficon{
+    height:35px;
+    width:35px;
+    border-radius:50%;
+    border:1px solid white;
+    margin-right:25px;
+}
+
+#proficon img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+
+#sbox{
+    width:90vw;
+    height:40px;
+    max-width: 561px;
+    background:#4d5156;
+    border-radius:20px;
+    padding:5px 10px;
+    display:flex;
+    align-items: center;
+    gap: 8px;
+    margin:4vh auto;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.3);
+}
+#sbox input{
+    flex: 1;
+    font-size:17px;
+    margin-left:10px;
+    border: none; 
+    background: none;
+    color: white;
+    padding: 0 5px;
+    min-width: 0;
+}
+#sbox input:focus {
+    outline: none;
+}
+#sbox span.material-symbols-outlined {
+    color: #999EA7;
+    flex-shrink: 0; 
+}
+#sbox button{
+    cursor: pointer;
+    border:none;
+    background:none;
+    color:white;
+    flex-shrink: 0;
+}
+#aibtn{
+    flex-shrink: 0;
+    white-space: nowrap; 
+    margin-left: auto; 
+    height:25px;
+    background:#4d5156;
+    font-size:15px;
+    border-radius:20px;
+    border: 2px solid #999EA7;
+    padding: 5px;
+    display:flex;
+    align-items: center;
+    color:#999EA7;
+    justify-content: center;
+    transition: 0.5s;
+         
+}
+
+#aibtn:hover{
+    border: 4px solid hsl(300, 73%, 74%);
+
+}
+
+#gtag{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+}
+
+#gtag button{
+    font-size:15px;
+    padding:8px;
+    border:none;
+    border-radius:10px;
+    background-color: #303134;
+    color: #999EA7;
+}
+
+#topad{
+    text-align: center;
+    padding-bottom:10px;
+    margin-top:20px;
+    color:#999EA7;
+}
+
+#glang{
+    text-align: center;
+    font-size:13px;
+    padding-bottom:10px;
+    margin-top:10px;
+    color:white;
+
+}
+
+#end{
+    position:relative ;
+    /*border-top:0.4px solid white;*/
+    height:150px;
+    width:100vw;
+    background:#171717;
+    margin-top:80vh;
+    color: grey;
+    
+    
+}
+
+#country{
+    width:100vw;
+    height:25%;
+    display:flex;
+    padding:10px;
+    align-items: center;
+    border-bottom:1px solid grey;
+    
+}
+
+#end1, #end2{
+    text-align:center;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+#end a{
+    color: grey;
+    font-size:15px;
+    margin:5px;
+    text-decoration:none;
+}
+
+
+.lighttheme {
+  --main: white;
+    color: black;
+}
+
+.lighttheme body {
+  background-color: var(--main);
+}
+
+.lighttheme #sbox {
+  background: #f1f3f4;
+  color: black;
+}
+.lighttheme #sbox input{
+  background: #f1f3f4;
+  color: black;
+}
+
+.lighttheme #aibtn {
+    background-color: #f1f3f4;
+}
+
+.lighttheme #gtag button {
+  background-color: #e4e4e4;
+  color: #202124;
+}
+
+.lighttheme #end {
+  background: #f1f3f4;
+  color: #555;
+}
+
+.lighttheme #top{
+    color: #999EA7;
+}
+.lighttheme #top a{
+    color: #999EA7;
+}
+
+.lighttheme .langgg{
+    color: blue;
+}
+.lighttheme #gtag{
+    color:#999EA7;
+}
+.lighttheme .g1{
+    color: #4285F4;
+}
+
+.lighttheme .o1{
+    color: #EA4335;
+}
+.lighttheme .o2{
+    color: #FBBC05;
+}
+
+.lighttheme .g2{
+    color: #4285F4;
+}
+
+.lighttheme .l{
+    color: #34A853;
+}
+
+.lighttheme .rot{
+    color: #EA4335;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
